@@ -64,7 +64,7 @@ These scripts need sudo permissions, so you may want to check their instructions
 e.g. `source ~/rapp/robots/install/setup.bash`<br/>
 
 2. Launch example gazebo simulation:<br/>
-`roslaunch elektron_gazebo elektron_world.launch`<br/>
+`roslaunch elektron_gazebo elektron_world_minimal.launch`<br/>
 
 ### Physical robot
 
